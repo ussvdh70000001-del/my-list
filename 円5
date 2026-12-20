@@ -1,3 +1,263 @@
+#EXTM3U url-tvg="https://coffee.linxei.biz.id/epg/kai-epg.xml" tvg-shift="0" m3uautoload="1"
+#EXT-X-APTV-PREVIEW:FALSE
+#EXT-X-APTV-LATENCY:FALSE
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="gd05" tvg-logo="https://p.sankuria.sbs/icons/icon_4.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/ec30061b2fefd1c3/replay.m3u8?mode=hls&start=${start}",Fuji TV
+https://coffee.linxei.biz.id/stream/jp/ec30061b2fefd1c3/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="gd02" tvg-logo="https://p.sankuria.sbs/icons/icon_1.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/0dffb83a47dd5935/replay.m3u8?mode=hls&start=${start}",NHK E
+https://coffee.linxei.biz.id/stream/jp/0dffb83a47dd5935/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="nhk_g_tky" tvg-logo="https://p.sankuria.sbs/icons/icon_0.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/78e9b54ee9f5b887/replay.m3u8?mode=hls&start=${start}",NHK G
+https://coffee.linxei.biz.id/stream/jp/78e9b54ee9f5b887/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="nhk_g_sub" tvg-logo="https://p.sankuria.sbs/icons/icon_0.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/e222f142ef7c37c9/replay.m3u8?mode=hls&start=${start}",NHK G SUB
+https://coffee.linxei.biz.id/stream/jp/e222f142ef7c37c9/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="gd03" tvg-logo="https://p.sankuria.sbs/icons/icon_2.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/92cebf55952f87f1/replay.m3u8?mode=hls&start=${start}",NTV
+https://coffee.linxei.biz.id/stream/jp/92cebf55952f87f1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="gd04" tvg-logo="https://p.sankuria.sbs/icons/icon_3.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/7c24c0580d4f444a/replay.m3u8?mode=hls&start=${start}",TBS
+https://coffee.linxei.biz.id/stream/jp/7c24c0580d4f444a/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="gd08" tvg-logo="https://p.sankuria.sbs/icons/icon_7.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/405d72287717212f/replay.m3u8?mode=hls&start=${start}",TOKYO MX1
+https://coffee.linxei.biz.id/stream/jp/405d72287717212f/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="tokyo_mx2" tvg-logo="https://p.sankuria.sbs/icons/icon_8.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/01c44f1ea02635ae/replay.m3u8?mode=hls&start=${start}",TOKYO MX2
+https://coffee.linxei.biz.id/stream/jp/01c44f1ea02635ae/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="gd06" tvg-logo="https://p.sankuria.sbs/icons/icon_5.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/719e29004c4b95e5/replay.m3u8?mode=hls&start=${start}",TV Asahi
+https://coffee.linxei.biz.id/stream/jp/719e29004c4b95e5/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Tokyo | EU 01" tvg-id="gd07" tvg-logo="https://p.sankuria.sbs/icons/icon_6.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/21f6b513c1514083/replay.m3u8?mode=hls&start=${start}",TV Tokyo
+https://coffee.linxei.biz.id/stream/jp/21f6b513c1514083/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="gx02" tvg-logo="https://p.sankuria.sbs/icons/icon_10.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/753e6eada165b7a1/replay.m3u8?mode=hls&start=${start}",ABC
+https://coffee.linxei.biz.id/stream/jp/753e6eada165b7a1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="kbs" tvg-logo="https://p.sankuria.sbs/icons/icon_14.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/d4750d10a156dc33/replay.m3u8?mode=hls&start=${start}",KBS
+https://coffee.linxei.biz.id/stream/jp/d4750d10a156dc33/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="gx03" tvg-logo="https://p.sankuria.sbs/icons/icon_11.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/63a3ab6db73baf84/replay.m3u8?mode=hls&start=${start}",Kansai TV
+https://coffee.linxei.biz.id/stream/jp/63a3ab6db73baf84/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="gx01" tvg-logo="https://p.sankuria.sbs/icons/icon_9.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/84209235c869d88d/replay.m3u8?mode=hls&start=${start}",MBS
+https://coffee.linxei.biz.id/stream/jp/84209235c869d88d/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="gx06" tvg-logo="https://p.sankuria.sbs/icons/icon_0.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/2e7800089caf6ff2/replay.m3u8?mode=hls&start=${start}",NHK G Osaka
+https://coffee.linxei.biz.id/stream/jp/2e7800089caf6ff2/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="gx07" tvg-logo="https://p.sankuria.sbs/icons/icon_sun.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/f8ab0a4b8234b223/replay.m3u8?mode=hls&start=${start}",SUN
+https://coffee.linxei.biz.id/stream/jp/f8ab0a4b8234b223/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="gx05" tvg-logo="https://p.sankuria.sbs/icons/icon_13.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a7d241633175c344/replay.m3u8?mode=hls&start=${start}",TV Osaka
+https://coffee.linxei.biz.id/stream/jp/a7d241633175c344/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="Kansai | EU 01" tvg-id="gx04" tvg-logo="https://p.sankuria.sbs/icons/icon_12.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a5c7151c8cdb8a10/replay.m3u8?mode=hls&start=${start}",ytv
+https://coffee.linxei.biz.id/stream/jp/a5c7151c8cdb8a10/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs15" tvg-logo="https://p.sankuria.sbs/icons/icon_42.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/3ee1eeb9e6497bc3/replay.m3u8?mode=hls&start=${start}",Animax
+https://coffee.linxei.biz.id/stream/jp/3ee1eeb9e6497bc3/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs08" tvg-logo="https://p.sankuria.sbs/icons/icon_32.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/f16974fb01f07ec4/replay.m3u8?mode=hls&start=${start}",BS 10 Premium
+https://coffee.linxei.biz.id/stream/jp/f16974fb01f07ec4/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs_12" tvg-logo="https://p.sankuria.sbs/icons/icon_26.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a5c9ad9674153a87/replay.m3u8?mode=hls&start=${start}",BS 12
+https://coffee.linxei.biz.id/stream/jp/a5c9ad9674153a87/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs03" tvg-logo="https://p.sankuria.sbs/icons/icon_19.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/fe973f589fa8b49c/replay.m3u8?mode=hls&start=${start}",BS Asahi
+https://coffee.linxei.biz.id/stream/jp/fe973f589fa8b49c/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs06" tvg-logo="https://p.sankuria.sbs/icons/icon_24.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/c198de395dbb5640/replay.m3u8?mode=hls&start=${start}",BS Fuji
+https://coffee.linxei.biz.id/stream/jp/c198de395dbb5640/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs02" tvg-logo="https://p.sankuria.sbs/icons/icon_18.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a586cc4493b9a0e4/replay.m3u8?mode=hls&start=${start}",BS NTV
+https://coffee.linxei.biz.id/stream/jp/a586cc4493b9a0e4/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="ntv_4k_test" tvg-logo="https://p.sankuria.sbs/icons/icon_18.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/d6b5f33aced54aa1/replay.m3u8?mode=hls&start=${start}",BS NTV 4K
+https://coffee.linxei.biz.id/stream/jp/d6b5f33aced54aa1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs04" tvg-logo="https://p.sankuria.sbs/icons/icon_21.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/3138c16ae720a30f/replay.m3u8?mode=hls&start=${start}",BS TBS
+https://coffee.linxei.biz.id/stream/jp/3138c16ae720a30f/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs05" tvg-logo="https://p.sankuria.sbs/icons/icon_23.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/175ccd7ecbde3774/replay.m3u8?mode=hls&start=${start}",BS TV Tokyo
+https://coffee.linxei.biz.id/stream/jp/175ccd7ecbde3774/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs_yoshimoto" tvg-logo="https://p.sankuria.sbs/icons/icon_35.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/96e5e499de81b4a7/replay.m3u8?mode=hls&start=${start}",BS Yoshimoto
+https://coffee.linxei.biz.id/stream/jp/96e5e499de81b4a7/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs10" tvg-logo="https://p.sankuria.sbs/icons/icon_31.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/45f5bbce31edcfe1/replay.m3u8?mode=hls&start=${start}",BS10
+https://coffee.linxei.biz.id/stream/jp/45f5bbce31edcfe1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs_11" tvg-logo="https://p.sankuria.sbs/icons/icon_25.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/f8cd2c02da0a8142/replay.m3u8?mode=hls&start=${start}",BS11
+https://coffee.linxei.biz.id/stream/jp/f8cd2c02da0a8142/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs24" tvg-logo="https://p.sankuria.sbs/icons/icon_43.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/ca3e592be4f78f00/replay.m3u8?mode=hls&start=${start}",Disney Channel
+https://coffee.linxei.biz.id/stream/jp/ca3e592be4f78f00/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs25" tvg-logo="https://p.sankuria.sbs/icons/icon_41.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/b5d5606dbd5dbfc1/replay.m3u8?mode=hls&start=${start}",Fishing Vision
+https://coffee.linxei.biz.id/stream/jp/b5d5606dbd5dbfc1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs14" tvg-logo="https://p.sankuria.sbs/icons/icon_36.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/c82f516fd1853fcd/replay.m3u8?mode=hls&start=${start}",Green Channel
+https://coffee.linxei.biz.id/stream/jp/c82f516fd1853fcd/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs31" tvg-logo="https://p.sankuria.sbs/icons/icon_jcom_bs.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/6f15c7beb88e5ddb/replay.m3u8?mode=hls&start=${start}",JCOM BS
+https://coffee.linxei.biz.id/stream/jp/6f15c7beb88e5ddb/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs18" tvg-logo="https://p.sankuria.sbs/icons/icon_37.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/bb07305290bf2598/replay.m3u8?mode=hls&start=${start}",JSport 1
+https://coffee.linxei.biz.id/stream/jp/bb07305290bf2598/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs19" tvg-logo="https://p.sankuria.sbs/icons/icon_38.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/c2a2ec9500b083bd/replay.m3u8?mode=hls&start=${start}",JSport 2
+https://coffee.linxei.biz.id/stream/jp/c2a2ec9500b083bd/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs21" tvg-logo="https://p.sankuria.sbs/icons/icon_39.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/2e631227b98b88ce/replay.m3u8?mode=hls&start=${start}",JSport 3
+https://coffee.linxei.biz.id/stream/jp/2e631227b98b88ce/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs22" tvg-logo="https://p.sankuria.sbs/icons/icon_40.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/4d3ff877c42a6ab3/replay.m3u8?mode=hls&start=${start}",JSport 4
+https://coffee.linxei.biz.id/stream/jp/4d3ff877c42a6ab3/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs11" tvg-logo="https://p.sankuria.sbs/icons/icon_17.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/bc8095c90ccfe895/replay.m3u8?mode=hls&start=${start}",NHK BS
+https://coffee.linxei.biz.id/stream/jp/bc8095c90ccfe895/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="nhk_bs_2" tvg-logo="https://p.sankuria.sbs/icons/icon_17.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/6597adc17d46862f/replay.m3u8?mode=hls&start=${start}",NHK BS 2
+https://coffee.linxei.biz.id/stream/jp/6597adc17d46862f/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="nhk_8k" tvg-logo="https://p.sankuria.sbs/icons/logo_nhk8.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/4170e4da8b11e828/replay.m3u8?mode=hls&start=${start}",NHK BS8K
+https://coffee.linxei.biz.id/stream/jp/4170e4da8b11e828/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs01" tvg-logo="https://p.sankuria.sbs/icons/icon_15.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/3b1d9e226916e40a/replay.m3u8?mode=hls&start=${start}",NHK BSP4K
+https://coffee.linxei.biz.id/stream/jp/3b1d9e226916e40a/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs23" tvg-logo="https://p.sankuria.sbs/icons/icon_33.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/0ad186e4021c54f9/replay.m3u8?mode=hls&start=${start}",Nihon Eiga Senmon
+https://coffee.linxei.biz.id/stream/jp/0ad186e4021c54f9/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs07" tvg-logo="https://p.sankuria.sbs/icons/icon_29.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/cfcea878e0c98a23/replay.m3u8?mode=hls&start=${start}",WOWOW Cinema
+https://coffee.linxei.biz.id/stream/jp/cfcea878e0c98a23/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs20" tvg-logo="https://p.sankuria.sbs/icons/icon_28.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/01e41397542d8a2e/replay.m3u8?mode=hls&start=${start}",WOWOW Live
+https://coffee.linxei.biz.id/stream/jp/01e41397542d8a2e/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="wowow_plus" tvg-logo="https://p.sankuria.sbs/icons/icon_30.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/423414afeba27928/replay.m3u8?mode=hls&start=${start}",WOWOW Plus
+https://coffee.linxei.biz.id/stream/jp/423414afeba27928/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="BS | EU 01" tvg-id="bs12" tvg-logo="https://p.sankuria.sbs/icons/icon_27.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a41d29d101a78b77/replay.m3u8?mode=hls&start=${start}",WOWOW Prime
+https://coffee.linxei.biz.id/stream/jp/a41d29d101a78b77/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="at-x" tvg-logo="https://p.sankuria.sbs/icons/icon_80.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/8ec4361a6b802417/replay.m3u8?mode=hls&start=${start}",AT-X
+https://coffee.linxei.biz.id/stream/jp/8ec4361a6b802417/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="action_channel" tvg-logo="https://p.sankuria.sbs/icons/icon_56.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/81864f9d9e7b5a16/replay.m3u8?mode=hls&start=${start}",Action Channel
+https://coffee.linxei.biz.id/stream/jp/81864f9d9e7b5a16/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs24" tvg-logo="https://p.sankuria.sbs/icons/icon_88.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/26232c499331eba3/replay.m3u8?mode=hls&start=${start}",Animal Planet
+https://coffee.linxei.biz.id/stream/jp/26232c499331eba3/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs15" tvg-logo="https://p.sankuria.sbs/icons/icon_bbc.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/ef2a85607053aa9b/replay.m3u8?mode=hls&start=${start}",BBC News
+https://coffee.linxei.biz.id/stream/jp/ef2a85607053aa9b/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs16" tvg-logo="https://p.sankuria.sbs/icons/icon_cnnj.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/31ac90b9ac9e9d46/replay.m3u8?mode=hls&start=${start}",CNNj
+https://coffee.linxei.biz.id/stream/jp/31ac90b9ac9e9d46/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs25" tvg-logo="https://p.sankuria.sbs/icons/icon_84.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/1ef3276a9bfe9289/replay.m3u8?mode=hls&start=${start}",Cartoon Network
+https://coffee.linxei.biz.id/stream/jp/1ef3276a9bfe9289/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs29" tvg-logo="https://p.sankuria.sbs/icons/icon_69.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/32368b49926ccd48/replay.m3u8?mode=hls&start=${start}",Channel Ginga
+https://coffee.linxei.biz.id/stream/jp/32368b49926ccd48/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="dlife" tvg-logo="https://p.sankuria.sbs/icons/icon_54.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/d227f5e9f98d61f3/replay.m3u8?mode=hls&start=${start}",DLife
+https://coffee.linxei.biz.id/stream/jp/d227f5e9f98d61f3/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs08" tvg-logo="https://p.sankuria.sbs/icons/icon_87.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/77f2139f77480e0c/replay.m3u8?mode=hls&start=${start}",Discovery Channel
+https://coffee.linxei.biz.id/stream/jp/77f2139f77480e0c/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs23" tvg-logo="https://p.sankuria.sbs/icons/icon_81.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/519142369d5ec05c/replay.m3u8?mode=hls&start=${start}",Disney Junior
+https://coffee.linxei.biz.id/stream/jp/519142369d5ec05c/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs22" tvg-logo="https://p.sankuria.sbs/icons/icon_45.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/ea8490dd19ec5adb/replay.m3u8?mode=hls&start=${start}",Eisei Gekijo
+https://coffee.linxei.biz.id/stream/jp/ea8490dd19ec5adb/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs20" tvg-logo="https://p.sankuria.sbs/icons/icon_50.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/096b2c6a5208dc41/replay.m3u8?mode=hls&start=${start}",Family Gekijyo
+https://coffee.linxei.biz.id/stream/jp/096b2c6a5208dc41/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="fighting_tv_samurai" tvg-logo="https://p.sankuria.sbs/icons/icon_62.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/3400f81d329d79bf/replay.m3u8?mode=hls&start=${start}",Fighting TV Samurai
+https://coffee.linxei.biz.id/stream/jp/3400f81d329d79bf/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs26" tvg-logo="https://p.sankuria.sbs/icons/icon_72.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/92e7527b554d9c08/replay.m3u8?mode=hls&start=${start}",Fuji TV Next
+https://coffee.linxei.biz.id/stream/jp/92e7527b554d9c08/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="fuji_tv_one" tvg-logo="https://p.sankuria.sbs/icons/icon_70.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/ab1ae46068977113/replay.m3u8?mode=hls&start=${start}",Fuji TV ONE
+https://coffee.linxei.biz.id/stream/jp/ab1ae46068977113/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="fuji_tv_two" tvg-logo="https://p.sankuria.sbs/icons/icon_71.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/3eff6bfb92a5d2b1/replay.m3u8?mode=hls&start=${start}",Fuji TV TWO
+https://coffee.linxei.biz.id/stream/jp/3eff6bfb92a5d2b1/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs17" tvg-logo="https://p.sankuria.sbs/icons/icon_59.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/eae4cc5a84ceb260/replay.m3u8?mode=hls&start=${start}",GAORA SPORTS
+https://coffee.linxei.biz.id/stream/jp/eae4cc5a84ceb260/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs03" tvg-logo="https://p.sankuria.sbs/icons/icon_61.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/ac01fb0b2342ee19/replay.m3u8?mode=hls&start=${start}",Golf Network
+https://coffee.linxei.biz.id/stream/jp/ac01fb0b2342ee19/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs09" tvg-logo="https://p.sankuria.sbs/icons/icon_85.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/c9f6bc7d18f0a375/replay.m3u8?mode=hls&start=${start}",History
+https://coffee.linxei.biz.id/stream/jp/c9f6bc7d18f0a375/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs05" tvg-logo="https://p.sankuria.sbs/icons/icon_51.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/e964cacb5abc1d10/replay.m3u8?mode=hls&start=${start}",Home Drama Channel
+https://coffee.linxei.biz.id/stream/jp/e964cacb5abc1d10/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs04" tvg-logo="https://p.sankuria.sbs/icons/icon_49.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/91479d7fb7f8b414/replay.m3u8?mode=hls&start=${start}",Jidaigeki Senmon
+https://coffee.linxei.biz.id/stream/jp/91479d7fb7f8b414/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="kbs-world_jp" tvg-logo="https://p.sankuria.sbs/icons/icon_kbs.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a8a816d3b58e8bab/replay.m3u8?mode=hls&start=${start}",KBS World
+https://coffee.linxei.biz.id/stream/jp/a8a816d3b58e8bab/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="kntv" tvg-logo="https://p.sankuria.sbs/icons/icon_96.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/219fda6091e2a628/replay.m3u8?mode=hls&start=${start}",KNTV
+https://coffee.linxei.biz.id/stream/jp/219fda6091e2a628/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs13" tvg-logo="https://p.sankuria.sbs/icons/icon_78.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/0df9dd5391de9a59/replay.m3u8?mode=hls&start=${start}",Kayo Pops
+https://coffee.linxei.biz.id/stream/jp/0df9dd5391de9a59/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs07" tvg-logo="https://p.sankuria.sbs/icons/icon_79.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/f10e915d26e947c4/replay.m3u8?mode=hls&start=${start}",Kids Station TV
+https://coffee.linxei.biz.id/stream/jp/f10e915d26e947c4/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs19" tvg-logo="https://p.sankuria.sbs/icons/icon_55.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/f537167511c7c277/replay.m3u8?mode=hls&start=${start}",LaLa TV
+https://coffee.linxei.biz.id/stream/jp/f537167511c7c277/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs18" tvg-logo="https://p.sankuria.sbs/icons/icon_74.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a68b8645d8cadb94/replay.m3u8?mode=hls&start=${start}",MTV
+https://coffee.linxei.biz.id/stream/jp/a68b8645d8cadb94/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="me-tele_next" tvg-logo="https://p.sankuria.sbs/icons/icon_mtele.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/8565d905dc9f30d5/replay.m3u8?mode=hls&start=${start}",Me-Tele NEXT
+https://coffee.linxei.biz.id/stream/jp/8565d905dc9f30d5/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="mnet_jp" tvg-logo="https://p.sankuria.sbs/icons/icon_mnet.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/c3eabd517dd106a9/replay.m3u8?mode=hls&start=${start}",Mnet
+https://coffee.linxei.biz.id/stream/jp/c3eabd517dd106a9/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs21" tvg-logo="https://p.sankuria.sbs/icons/icon_52.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/eb9b1dfaf38dd02c/replay.m3u8?mode=hls&start=${start}",Mondo TV
+https://coffee.linxei.biz.id/stream/jp/eb9b1dfaf38dd02c/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="movie_plus" tvg-logo="https://p.sankuria.sbs/icons/icon_48.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/a74d5731aa7014ef/replay.m3u8?mode=hls&start=${start}",Movie Plus
+https://coffee.linxei.biz.id/stream/jp/a74d5731aa7014ef/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs06" tvg-logo="https://p.sankuria.sbs/icons/icon_77.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/ae4ab835228f70ac/replay.m3u8?mode=hls&start=${start}",Music Japan TV
+https://coffee.linxei.biz.id/stream/jp/ae4ab835228f70ac/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="music_on_tv" tvg-logo="https://p.sankuria.sbs/icons/icon_75.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/1008351940943a07/replay.m3u8?mode=hls&start=${start}",Music ON TV
+https://coffee.linxei.biz.id/stream/jp/1008351940943a07/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="mystery_channel" tvg-logo="https://p.sankuria.sbs/icons/icon_57.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/cd3def94d8059757/replay.m3u8?mode=hls&start=${start}",Mystery Channel
+https://coffee.linxei.biz.id/stream/jp/cd3def94d8059757/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="neco_ch" tvg-logo="https://p.sankuria.sbs/icons/icon_46.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/469d6dd9cc7fd013/replay.m3u8?mode=hls&start=${start}",NECO Ch
+https://coffee.linxei.biz.id/stream/jp/469d6dd9cc7fd013/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="ntv_news24" tvg-logo="https://p.sankuria.sbs/icons/icon_ntv24.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/fe1ffcfae5455d1e/replay.m3u8?mode=hls&start=${start}",NTV News24
+https://coffee.linxei.biz.id/stream/jp/fe1ffcfae5455d1e/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs10" tvg-logo="https://p.sankuria.sbs/icons/icon_86.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/c158d6821d2dd4b0/replay.m3u8?mode=hls&start=${start}",National Geographic Japan
+https://coffee.linxei.biz.id/stream/jp/c158d6821d2dd4b0/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="cs02" tvg-logo="https://p.sankuria.sbs/icons/icon_60.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/70b5960c7436dbec/replay.m3u8?mode=hls&start=${start}",Nittele G+
+https://coffee.linxei.biz.id/stream/jp/70b5960c7436dbec/stream-output.m3u8?mode=hls
+
+#EXTINF:-1 group-title="CS | EU 01" tvg-id="nittele_plus" tvg-logo="https://p.sankuria.sbs/icons/icon_68.png" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/0a1a5e0f06932c46/replay.m3u8?mode=hls&start=${start}",Nittele Plus
 https://coffee.linxei.biz.id/stream/jp/0a1a5e0f06932c46/stream-output.m3u8?mode=hls
 
 #EXTINF:-1 group-title="CS | EU 01 | NSFW" tvg-id="nouve_para" tvg-logo="https://p.sankuria.sbs/icons/icon_np.gif" catchup="default" catchup-days="6" catchup-source="https://coffee.linxei.biz.id/stream/jp/82df5c997142db06/replay.m3u8?mode=hls&start=${start}",Nouvelle Paradise
